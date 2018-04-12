@@ -1,2 +1,2 @@
 * CRM
-  * Realty units
+  * Objects

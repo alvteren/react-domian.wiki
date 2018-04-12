@@ -1,4 +1,0 @@
-* CRM
-  * Objects
-  * Leads
-

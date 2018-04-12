@@ -1,3 +1,0 @@
-# Leads
-## Methods
-### Get list
